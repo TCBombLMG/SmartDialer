@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Dialer</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_keypad">Keypad</string>
+
+    <!-- Keypad Screen -->
+    <string name="action_add_number">Add Number</string>
+    <string name="action_call">Call</string>
+    <string name="action_backspace">Delete digit</string>
+    <string name="action_paste_number">Paste number</string>
+    <string name="hint_enter_number">Enter a number</string>
+    <string name="cd_call_button">Place call</string>
+    <string name="cd_appearance_settings">Appearance and dialer settings</string>
+
+    <!-- Contacts Screen -->
+    <string name="title_contacts">Contacts</string>
+    <string name="search_contacts_hint">Search contacts</string>
+    <string name="cd_add_contact">Add new contact</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="empty_contacts_title">No Contacts Yet</string>
+    <string name="empty_contacts_subtitle">Save people with custom photos, phone numbers, and favorites for quick dialing.</string>
+    <string name="empty_search_title">No Matches</string>
+    <string name="empty_search_subtitle">Try searching by name, phone number, or company.</string>
+
+    <!-- Favorites & Speed Dial Screen -->
+    <string name="title_favorites">Favorites</string>
+    <string name="badge_speed_dial">Speed Dial</string>
+    <string name="section_pinned_speed_dial">Pinned for One-Tap Dialing</string>
+    <string name="section_frequently_called">Frequently Called</string>
+    <string name="empty_favorites_title">No Speed Dial Contacts</string>
+    <string name="empty_favorites_subtitle">Pin your frequently called contacts here for instant one-tap dialing.</string>
+    <string name="action_add_favorite">Pin Contact</string>
+    <string name="action_pin">Pin</string>
+    <string name="cd_unpin_favorite">Unpin from Speed Dial</string>
+    <string name="cd_move_earlier">Move earlier</string>
+    <string name="cd_move_later">Move later</string>
+    <string name="search_pin_contact_hint">Search contacts to pin</string>
+    <string name="calls_count_singular">%1$d call</string>
+    <string name="calls_count_plural">%1$d calls</string>
+
+    <!-- Recents Screen -->
+    <string name="title_recents">Recents</string>
+    <string name="filter_all">All</string>
+    <string name="filter_missed">Missed</string>
+    <string name="action_clear_recents">Clear</string>
+    <string name="dialog_clear_recents_title">Clear All Recents?</string>
+    <string name="dialog_clear_recents_message">This will remove your call history stored in this app.</string>
+    <string name="empty_recents_title">No Recent Calls</string>
+    <string name="empty_recents_subtitle">Calls you make from the Keypad, Contacts, or Favorites—or synced from your device—will appear here.</string>
+    <string name="cd_contact_info">Call and contact details</string>
+    <string name="cd_delete_recent">Remove call record</string>
+    <string name="call_type_incoming">Incoming</string>
+    <string name="call_type_outgoing">Outgoing</string>
+    <string name="call_type_missed">Missed</string>
+    <string name="call_detail_incoming">Incoming Call</string>
+    <string name="call_detail_outgoing">Outgoing Call</string>
+    <string name="call_detail_missed">Missed Call</string>
+    <string name="label_call_duration">Duration</string>
+    <string name="label_call_time">Time</string>
+    <string name="action_call_back">Call Back</string>
+    <string name="action_view_contact">View Contact</string>
+    <string name="action_create_contact">Create New Contact</string>
+    <string name="banner_sync_call_log_title">Sync Device Call Log</string>
+    <string name="banner_sync_call_log_subtitle">Show incoming, outgoing, and missed calls with durations</string>
+    <string name="action_sync">Sync</string>
+    <string name="cd_sync_call_log">Sync device call log</string>
+
+    <!-- Contact Detail Screen -->
+    <string name="action_edit">Edit</string>
+    <string name="action_message">Message</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_favorited">Favorited</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_delete_contact">Delete Contact</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_email">Email</string>
+    <string name="label_notes">Notes</string>
+    <string name="dialog_delete_contact_title">Delete Contact?</string>
+    <string name="dialog_delete_contact_message">Are you sure you want to delete this contact? This cannot be undone.</string>
+    <string name="snackbar_copied">Copied to clipboard</string>
+
+    <!-- Contact Editor Screen -->
+    <string name="title_new_contact">New Contact</string>
+    <string name="title_edit_contact">Edit Contact</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_add_photo">Add Photo</string>
+    <string name="action_change_photo">Edit Photo</string>
+    <string name="action_remove_photo">Remove Photo</string>
+    <string name="field_first_name">First name</string>
+    <string name="field_last_name">Last name</string>
+    <string name="field_company">Company</string>
+    <string name="field_phone">Phone number</string>
+    <string name="field_phone_label">Label</string>
+    <string name="field_email">Email</string>
+    <string name="field_notes">Notes</string>
+    <string name="label_avatar_color">Avatar Color</string>
+    <string name="error_contact_validation">Please enter a name or phone number.</string>
+
+    <!-- Appearance, Wi-Fi Calling & Privacy Settings -->
+    <string name="title_settings">Dialer, Wi-Fi Call &amp; Privacy</string>
+    <string name="label_theme_mode">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="label_keypad_tones">Keypad Tones</string>
+    <string name="label_haptic_feedback">Haptic Feedback</string>
+    <string name="label_direct_call">Direct Call (Requires Permission)</string>
+
+    <!-- Wi-Fi Calling -->
+    <string name="label_wifi_calling">Prefer Wi-Fi Calling</string>
+    <string name="desc_wifi_calling">Uses carrier VoWiFi / Calling Accounts when Wi-Fi is connected</string>
+    <string name="status_wifi_call_ready">Wi-Fi Call Ready</string>
+    <string name="status_wifi_disconnected">Wi-Fi Off</string>
+    <string name="status_cellular_mode">Cellular</string>
+    <string name="action_wifi_calling_settings">Wi-Fi Calling Settings</string>
+    <string name="action_calling_accounts">Calling Accounts</string>
+    <string name="action_wifi_settings">Connect Wi-Fi</string>
+    <string name="badge_wifi_call">Wi-Fi</string>
+
+    <!-- Privacy Vault -->
+    <string name="privacy_badge_local">On-Device</string>
+    <string name="privacy_title">100% On-Device Privacy</string>
+    <string name="privacy_summary">Zero network permissions, no Google or external servers are ever pinged, no telemetry, and cloud backup is disabled. Contacts, photos, and call history stay strictly on your device.</string>
+    <string name="action_erase_all_data">Erase All Local Data</string>
+    <string name="dialog_erase_data_title">Erase All Local Data?</string>
+    <string name="dialog_erase_data_message">This permanently deletes all saved contacts, custom contact photos, and call history stored on this device.</string>
+    <string name="msg_data_erased">All local contacts and call history erased.</string>
+    <string name="msg_no_settings_screen">Unable to open system calling settings on this device.</string>
+
+    <!-- Generic & Errors -->
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="msg_no_dialer_app">No phone calling app available on this device.</string>
+    <string name="msg_no_sms_app">No messaging app available on this device.</string>
+    <string name="msg_dialer_fallback">Opened system dialer with number.</string>
+    <string name="msg_call_initiated">Calling %1$s</string>
+</resources>
